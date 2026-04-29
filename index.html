@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D SCAPE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="splash" class="page active" onclick="goTo('listing')">
+    <div class="stars-grid">
+  <div class="stars-grid">
+    <span class="star" style="top:14%;left:8%">★</span>
+    <span class="star" style="top:10%;left:14%">★</span>
+    <span class="star" style="top:18%;left:11%">★</span>
+    <span class="star" style="top:26%;left:8%">★</span>
+    <span class="star" style="top:22%;left:15%">★</span>
+    <span class="star" style="top:30%;left:12%">★</span>
+    <span class="star" style="top:14%;right:8%">★</span>
+    <span class="star" style="top:10%;right:14%">★</span>
+    <span class="star" style="top:18%;right:11%">★</span>
+    <span class="star" style="top:26%;right:8%">★</span>
+    <span class="star" style="top:22%;right:15%">★</span>
+    <span class="star" style="top:30%;right:12%">★</span>
+    <span class="star" style="bottom:18%;left:8%">★</span>
+    <span class="star" style="bottom:12%;left:14%">★</span>
+    <span class="star" style="bottom:22%;left:11%">★</span>
+    <span class="star" style="bottom:8%;left:8%">★</span>
+    <span class="star" style="bottom:14%;left:15%">★</span>
+    <span class="star" style="bottom:20%;left:18%">★</span>
+    <span class="star" style="bottom:18%;right:8%">★</span>
+    <span class="star" style="bottom:12%;right:14%">★</span>
+    <span class="star" style="bottom:22%;right:11%">★</span>
+    <span class="star" style="bottom:8%;right:8%">★</span>
+    <span class="star" style="bottom:14%;right:15%">★</span>
+    <span class="star" style="bottom:20%;right:18%">★</span>
+  </div>
+    </div>
+    <div class="splash-title">3D SCAPE</div>
+    <button class="splash-btn">ENTER</button>
+</div>
+
+<div id="listing" class="page">
+    <div class="shell">
+        <div class="topbar">
+            <div class="topbar-brand"><span class="logo-star">✦</span> 3D SCAPE</div>
+            <div class="topbar-right"><button class="btn-profile">Profile</button></div>
+        </div>
+        <div class="content">
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </div>
+</div>
+
+<div id="detail" class="page">
+    <div class="shell">
+        <div class="topbar">
+            <div class="topbar-brand" onclick="goTo('listing')" style="cursor:pointer">
+                <span class="logo-star">←</span> BACK
+            </div>
+        </div>
+        <div class="content" id="detailContent">
+            </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
